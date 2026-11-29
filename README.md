@@ -52,7 +52,7 @@ For **20 people × 20 forms = 400 manual operations** — easily a full day's wo
 
 **Solution:** The Field Mapping tab in Google Sheets acts as a translation layer — mapping each PDF's internal field names to the corresponding Google Sheet column. The Code node dynamically builds the correct payload for each form, ensuring only relevant fields are sent.
 
----
+----
 
 ### Challenge 2: Data Consistency and Human Error
 **Problem:** Manual form filling leads to typos, copy-paste errors, missing fields, and inconsistent formatting across documents — especially when the same data appears on multiple forms.
